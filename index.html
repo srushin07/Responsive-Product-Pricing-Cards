@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compare simple, flexible plans for your next project.">
+  <title>Plans & Pricing | Northstar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="pricing-page">
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Northstar home"><span class="brand-mark">✦</span> northstar</a>
+      <span class="header-note">SIMPLE PLANS. BIG POSSIBILITIES.</span>
+    </header>
+
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">PRICING THAT GROWS WITH YOU</p>
+      <h1 id="page-title">Choose your next<br><span>great move.</span></h1>
+      <p class="intro-copy">Everything you need to do your best work. Start small, scale when you're ready.</p>
+
+      <div class="billing-control" role="group" aria-label="Choose billing period">
+        <button class="billing-button active" id="monthly" type="button" aria-pressed="true">Monthly</button>
+        <button class="billing-button" id="yearly" type="button" aria-pressed="false">Yearly <span class="save-pill">SAVE 20%</span></button>
+      </div>
+    </section>
+
+    <section class="plans" aria-label="Available pricing plans">
+      <article class="plan-card">
+        <div class="plan-top">
+          <div class="plan-icon starter-icon">◌</div>
+          <p class="plan-kicker">FOR GETTING STARTED</p>
+          <h2>Starter</h2>
+          <p class="plan-description">The essentials to bring your ideas to life.</p>
+          <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="499" data-yearly="4790">499</span></div>
+          <p class="unit">per month</p>
+          <a class="plan-cta secondary-cta" href="mailto:hello@example.com?subject=Starter%20plan">Get started <span>↗</span></a>
+        </div>
+        <div class="features">
+          <p class="features-heading">WHAT'S INCLUDED</p>
+          <ul>
+            <li><span>✓</span> 1 active project</li>
+            <li><span>✓</span> Essential templates</li>
+            <li><span>✓</span> Basic analytics</li>
+            <li><span>✓</span> Email support</li>
+            <li><span>✓</span> 5 GB secure storage</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="plan-card popular-card">
+        <div class="popular-ribbon">MOST POPULAR</div>
+        <div class="plan-top">
+          <div class="plan-icon pro-icon">✳</div>
+          <p class="plan-kicker">FOR AMBITIOUS BUILDERS</p>
+          <h2>Pro</h2>
+          <p class="plan-description">More power and room to make things happen.</p>
+          <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="999" data-yearly="9590">999</span></div>
+          <p class="unit">per month</p>
+          <a class="plan-cta primary-cta" href="mailto:hello@example.com?subject=Pro%20plan">Choose Pro <span>↗</span></a>
+        </div>
+        <div class="features">
+          <p class="features-heading">EVERYTHING IN STARTER, PLUS</p>
+          <ul>
+            <li><span>✓</span> Unlimited projects</li>
+            <li><span>✓</span> Premium templates</li>
+            <li><span>✓</span> Advanced analytics</li>
+            <li><span>✓</span> Priority support</li>
+            <li><span>✓</span> 100 GB secure storage</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="plan-card">
+        <div class="plan-top">
+          <div class="plan-icon team-icon">⌘</div>
+          <p class="plan-kicker">FOR TEAMS THAT SCALE</p>
+          <h2>Team</h2>
+          <p class="plan-description">Bring everyone together and go further.</p>
+          <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="1999" data-yearly="19190">1999</span></div>
+          <p class="unit">per month</p>
+          <a class="plan-cta secondary-cta" href="mailto:hello@example.com?subject=Team%20plan">Talk to us <span>↗</span></a>
+        </div>
+        <div class="features">
+          <p class="features-heading">EVERYTHING IN PRO, PLUS</p>
+          <ul>
+            <li><span>✓</span> Shared team workspace</li>
+            <li><span>✓</span> Roles and permissions</li>
+            <li><span>✓</span> Team activity reports</li>
+            <li><span>✓</span> Dedicated support</li>
+            <li><span>✓</span> 1 TB secure storage</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <footer class="page-footer">
+      <p>All prices are illustrative and shown in Indian rupees (INR).</p>
+      <p>Have a question? <a href="mailto:hello@example.com">We're happy to help.</a></p>
+    </footer>
+  </main>
+</body>
+</html>
